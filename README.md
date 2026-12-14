@@ -1,51 +1,33 @@
-# Partition Deed Format Bangla — Easy CV BD | ওয়ারিশ বন্টননামা দলিল ফরম্যাট
+# ওয়ারিশ বন্টননামা দলিল ফরম্যাট — Partition Deed Format Bangla
 
-**Inheritance partition deed (বন্টননামা) format in Bangla for Bangladesh.** Generate an heir partition deed with the Easy CV BD legal generator — heirs, shares and property schedule — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+পিতা-মাতার রেখে যাওয়া সম্পত্তি ওয়ারিশদের মধ্যে ভাগ করে নেওয়ার লিখিত দলিলই **ওয়ারিশ বন্টননামা**। Easy CV BD-এর এই generator দিয়ে বাংলায় ওয়ারিশদের নাম, প্রত্যেকের অংশ ও সম্পত্তির তফসিলসহ একটি গোছানো **বন্টননামা দলিলের** খসড়া তৈরি করে print করা যায়।
 
-**বাংলাদেশের জন্য বাংলায় ওয়ারিশ বন্টননামা দলিল ফরম্যাট।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে ওয়ারিশ, অংশ ও সম্পত্তির তফসিলসহ বন্টননামা তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[ওয়ারিশ বন্টননামা তৈরি করুন](https://easycvbd.com/legal/partition_deed_format_bangla.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## দলিলে যা যা থাকে
 
-👉 https://easycvbd.com/legal/partition_deed_format_bangla.php
+- **ওয়ারিশদের পরিচয়** — সব ওয়ারিশের নাম-ঠিকানা ও সম্পর্ক
+- **প্রত্যেকের অংশ (share)** — শরিয়ত/আইন অনুযায়ী কে কতটুকু পাচ্ছেন তার বিবরণ
+- **সম্পত্তির তফসিল** — মৌজা, খতিয়ান ও দাগ নম্বরসহ সম্পত্তির পরিচয়
+- **সম্মতির বক্তব্য** — সব ওয়ারিশের সম্মতিতে বণ্টন হয়েছে তার উল্লেখ
+- **সাক্ষী ও স্বাক্ষর** — সব পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ ওয়ারিশ, অংশ ও সম্পত্তির তথ্য পূরণ করুন।
+2. অংশের হিসাব ও তফসিল সবাই মিলে যাচাই করুন।
+3. Download/print করে রেজিস্ট্রি সম্পন্ন করুন।
 
-- Bangla বন্টননামা deed format for heir property division
-- Heir names, shares and property schedule sections
-- Fill-in generator with print-ready output
-- Works on mobile and computer
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**বন্টননামায় রেজিস্ট্রি লাগবে কি?**
+বন্টন দলিলে সাধারণত রেজিস্ট্রি প্রয়োজন হয়; স্থানীয়ভাবে যাচাই করে নিন।
 
-- ওয়ারিশ সম্পত্তি বণ্টনের জন্য বাংলা বন্টননামা দলিল ফরম্যাট
-- ওয়ারিশের নাম, অংশ ও সম্পত্তির তফসিল সেকশন
-- প্রিন্ট-রেডি আউটপুটসহ পূরণযোগ্য জেনারেটর
-- মোবাইল ও কম্পিউটারে চলে
+**অংশের হিসাব কীভাবে ঠিক হবে?**
+উত্তরাধিকার আইন অনুযায়ী হিসাব করে, প্রয়োজনে আইনজীবী বা দলিল লেখকের সাহায্য নিন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator above. / উপরের লাইভ জেনারেটর খুলুন।
-2. Enter heir and property details carefully. / ওয়ারিশ ও সম্পত্তির তথ্য সতর্কভাবে দিন।
-3. Download/print and complete registration/notarization as required. / ডাউনলোড/প্রিন্ট করে প্রয়োজনে রেজিস্ট্রি/নোটারি সম্পন্ন করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator is on the page above. No screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরের পেজে আছে। এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-partition deed format bangla, bontonnama dolil, inheritance deed bangladesh, ওয়ারিশ বন্টননামা, বন্টননামা দলিল ফরম্যাট, সম্পত্তি বণ্টন দলিল, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Is this legal advice?** No, format guide only; consult a lawyer/deed writer.
-**Registration needed?** Partition deeds usually need registration; verify locally.
-**Source code here?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**এটি কি আইনি পরামর্শ?** না, শুধু ফরম্যাট গাইড; আইনজীবী/দলিল লেখকের পরামর্শ নিন।
-**রেজিস্ট্রি লাগবে কি?** বন্টননামা সাধারণত রেজিস্ট্রি লাগে; স্থানীয়ভাবে যাচাই করুন।
-**এখানে সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
